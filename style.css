@@ -1,0 +1,74 @@
+body{
+    background-image: url(images/dLB5ai0.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    
+
+}
+
+
+a{
+    display: inline-block;
+    text-decoration: none ;
+    border: 2px solid rgba(74, 3, 3, 0.623);
+    border-radius: 3px;
+    background-color: rgb(17, 30, 92);
+    color: rgb(247, 234, 234); 
+    padding: 7px ;
+    width: 100px;
+    display: flex;
+    justify-content: center;
+}
+a:hover{
+    background-color: beige;
+    color: black;
+}
+nav{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+h1{
+    text-align: center;
+    color: rgb(172, 150, 121);
+    text-shadow: 2px;
+}
+h3{
+    color: aliceblue;
+    font-size: 25px;
+    font-style: oblique;
+   
+}
+ul{
+    color: aliceblue;
+}
+main{
+    padding: 20px;
+}
+p{
+    color: aliceblue;
+    font-size: larger;
+    line-height: 1.6;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    margin: auto;
+    width: 30%;
+    margin-top: 50px;
+    gap: 10px;
+}
+button{
+    background-color: brown;
+    color: aliceblue;
+    cursor: pointer;
+}
+button:hover{
+    background-color: black;
+    color: wheat;
+}
+.lol{
+    display: block;
+    margin: auto;
+}
